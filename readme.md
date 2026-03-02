@@ -63,7 +63,7 @@ Después de la crisis de misiles de cuba y el pico de detonaciones la presión p
 El fin de la guerra fría y el tratado de prohibición completa de la ONU redujo en gran medida las detonaciones. Pero...
 
 
-### ¿Por qué las detonaciones no cesaron en después del tratado de de prohibición?
+### ¿Por qué las detonaciones no cesaron después del tratado de prohibición?
 
 ![](./frames/explosions_since_1996.png)
 
